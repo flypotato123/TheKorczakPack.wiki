@@ -1,3 +1,8 @@
+Correct as of release 1.0.0
+## Unlocking:
+Every challenge is unlocked by beating the previous or discovering the associated Jokers.
+
+## Challenges:
 ### A Mechanic’s Requiem
 6 Joker Slots
 <br>
@@ -25,23 +30,19 @@ Start with Eternal Supreme Chairman
 <br>
 Each Ante, a random rank (unknowingly to you) gets one of the following effects, which take effect when cards with this rank are scored:
 <br>
-- Give X1.5 Mult
-<br>
-- Give +50 Chips
-<br>
-- Earn you 3$
-<br>
-- Get debuffed for the rest of the run
-<br>
-- Set your money to 0$
-<br>
-- Destroy a random Joker
-<br>
 
+- Give X1.5 Mult
+- Give +50 Chips
+- Earn you 3$
+- Get debuffed for the rest of the run
+- Set your money to 0$
+- Destroy a random Joker
 <br>
 Banned cards:
 <br>
 Vouchers: Hieroglyph/Petroglyph
+<br>
+
 ### Oh Kozyr, My Kozyr
 4 Joker slots
 <br>
@@ -53,16 +54,11 @@ All lowest ranked cards in scoring hand get debuffed after scoring, reset when B
 <br>
 Durak is set to a single suit every Ante and creates a Negative Joker according to its choice after all other Jokers are destroyed:
 <br>
-- Spades: Arrowhead
-<br>
-- Hearts: Bloodstone
-<br>
-- Clubs: Onyx Agate
-<br>
-- Diamonds: Rough Gem
-<br>
 
-<br>
+- Spades: Arrowhead
+- Hearts: Bloodstone
+- Clubs: Onyx Agate
+- Diamonds: Rough Gem
 The Jokers Durak creates can’t be sold
 <br>
 Durak destroys the Joker it creates when Boss Blind is defeated
@@ -82,7 +78,9 @@ Card packs and tags are banned
 Negative tags are banned
 <br>
 Banned Boss Blinds: Verdant Leaf, The Goad, The Window, The Head, The Club, The Plant, The Pillar
+
 ### Cryptid Hunting
+
 1 Hand, 5 Discards
 <br>
 Start with Eternal Compass and Eternal EotJK
