@@ -1,3 +1,4 @@
+## Uncommon Jokers
 ### Durak (U, $6)
 Each played card with [suit] gives +6 Mult when scored (suit changes every round)
 ### Supreme Chairman (U, $5)
@@ -40,6 +41,7 @@ Earn double the money when using The Hermit, Temperance or Immolate
 {limit is X2 times higher}
 ### X Marks the Joke (R, $8)
 Gains X0.2 Mult when playing most played poker hand, loses X0.2 Mult when playing not most played poker hand (Currently X1 Mult)
+## Rare Jokers
 ### Paladin (R, $8)
 +0 consumable slots, gains 1 slot when Boss Blind is defeated
 Creates a random consumable for every 2 slots it provides when Blind is selected
@@ -60,12 +62,13 @@ Raises probability by 1 when rerolling in the shop
 If triggered resets when Blind is defeated
 ### Painter (R, $8)
 Creates a random Tarot card if scoring hand contains a card with [suit] and a card with [suit] (must have room, suits change every round)
-
+## Crossover Jokers
 ### Space Dog (U, $6)
 Once per round, creates a random Planet card when using a Planet card (must have room)
 ### Jumpsuit Red (U, $6)
 Retriggers and then breaks all scoring Glass cards
 ### Helen (R, $7)
 Each face card gives +5 Mult when scored, 1 in 4 chance to destroy each and gain +1 Mult
+## Legendary Jokers
 ### Harlequin (L)
 1 in 2 chance for a scoring card to give X2 Mult
