@@ -25,9 +25,11 @@ King - The Chairman
 
 ## Spades - Space Dogs
 <br>
-Jack - Fritz
+Jack - Günther
 <br>
 Queen - Space Henry
+<br>
+King - The Demiurge
 <div align="center">
     <img src="https://github.com/user-attachments/assets/75f1f47e-ce1b-4a22-935d-a6d8e1a7e446" alt="3"/>
 </div>
