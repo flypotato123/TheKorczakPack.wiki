@@ -1,8 +1,8 @@
 Correct as of release 1.0.0
-## Unlocking:
+## Unlocking
 Every challenge is unlocked by beating the previous or discovering the associated Jokers.
 
-## Challenges:
+## Challenges
 ### A Mechanic’s Requiem
 6 Joker Slots
 <br>
